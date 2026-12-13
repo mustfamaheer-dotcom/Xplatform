@@ -1,0 +1,11 @@
+.DS_Store
+*.log
+.env
+vendor/
+node_modules/
+/uploads/profiles/*
+!/uploads/profiles/.gitkeep
+/uploads/posts/*
+!/uploads/posts/.gitkeep
+/uploads/resources/*
+!/uploads/resources/demo_*.txt

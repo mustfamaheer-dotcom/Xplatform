@@ -1,0 +1,12 @@
+EE310 STM32 Embedded C Starter Reference
+========================================
+
+1. Timer PWM Configuration:
+- Enable peripheral clock via RCC->APB1ENR.
+- Note: When APB1 prescaler != 1, timer clock = 2 * PCLK1.
+- PWM Frequency = Timer_Clock / ((PSC + 1) * (ARR + 1)).
+
+2. UART & I2C Checklist:
+- Configure GPIO pins in Alternate Function mode.
+- Enable pull-up resistors for I2C SDA/SCL lines.
+- Use DMA or ring buffers for non-blocking UART RX/TX.

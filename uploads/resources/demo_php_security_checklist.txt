@@ -1,0 +1,9 @@
+SE210 PHP & MySQL Security Checklist
+=====================================
+
+1. SQL Injection: Always use PDO prepared statements with ATTR_EMULATE_PREPARES = false.
+2. XSS: Escape all untrusted output with htmlspecialchars($str, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8').
+3. CSRF: Generate per-session cryptographic tokens (random_bytes(32)) and verify with hash_equals().
+4. Sessions: Set HttpOnly, SameSite=Lax, and call session_regenerate_id(true) on login.
+5. Passwords: Hash with password_hash(..., PASSWORD_DEFAULT) and verify with password_verify().
+6. File Uploads: Verify MIME type via finfo_file(), restrict extensions, rename files with random names, and block script execution in uploads/.

@@ -1,0 +1,17 @@
+CS302 Database Normalization & Indexing Guide
+==============================================
+
+1. Normal Forms:
+- 1NF: Atomic values, no repeating groups.
+- 2NF: 1NF + no partial dependencies on composite primary keys.
+- 3NF: 2NF + no transitive dependencies.
+- BCNF: Every determinant is a candidate key.
+
+2. B+Tree vs Hash Indexes:
+- B+Tree: Supports range queries (=, <, >, BETWEEN, ORDER BY, LIKE 'prefix%').
+- Hash: O(1) exact equality (=) only; not used for sorting or range scans.
+
+3. SQL Optimization Tips:
+- Always run EXPLAIN before optimizing.
+- Place selective equality columns first in composite indexes.
+- Avoid wrapping indexed columns in functions (e.g., YEAR(created_at)).

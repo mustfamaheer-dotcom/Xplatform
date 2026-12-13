@@ -1,0 +1,15 @@
+AI305 Neural Networks & Backpropagation Notes
+=============================================
+
+1. Forward Pass:
+z^(l) = W^(l) a^(l-1) + b^(l)
+a^(l) = sigma(z^(l))
+
+2. Backpropagation (Chain Rule):
+delta^(L) = dL/dz^(L)
+delta^(l) = (W^(l+1)^T delta^(l+1)) * sigma'(z^(l))
+
+3. Practical Training Tips:
+- Use AdamW with weight decay (e.g. 1e-2) for Transformers.
+- Apply gradient clipping (max_norm=1.0) to prevent exploding gradients.
+- Use mixed precision (AMP) and gradient accumulation on 8GB GPUs.

@@ -1,0 +1,14 @@
+MATH102 Linear Algebra Cheat Sheet
+==================================
+
+1. Eigenvalues & Eigenvectors:
+A v = lambda v  =>  det(A - lambda I) = 0
+
+2. Singular Value Decomposition (SVD):
+A = U Sigma V^T
+- U: m x m orthogonal (left singular vectors)
+- Sigma: m x n diagonal (singular values >= 0)
+- V^T: n x n orthogonal (right singular vectors)
+
+3. Orthogonality:
+Q^T Q = I  =>  Q^-1 = Q^T

@@ -1,0 +1,112 @@
+/* ==========================================================================
+   UniConnect - Responsive Breakpoints (Laptop, Tablet, Mobile)
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+    .app-shell {
+        grid-template-columns: 230px minmax(0, 1fr);
+    }
+    .right-sidebar {
+        display: none;
+    }
+}
+
+@media (max-width: 860px) {
+    .mobile-menu-btn {
+        display: inline-flex;
+    }
+
+    .app-shell,
+    .app-shell-2col {
+        grid-template-columns: 1fr;
+        padding-bottom: 4.5rem;
+    }
+
+    .left-sidebar {
+        position: fixed;
+        top: var(--topbar-height);
+        left: 0;
+        bottom: 0;
+        width: 270px;
+        z-index: 300;
+        transform: translateX(-105%);
+        transition: transform var(--transition);
+        padding: 0.75rem;
+        background: var(--bg);
+        overflow-y: auto;
+    }
+
+    .left-sidebar.open {
+        transform: translateX(0);
+    }
+
+    .sidebar-overlay {
+        display: none;
+    }
+
+    .left-sidebar.open .sidebar-overlay {
+        display: block;
+        position: fixed;
+        inset: var(--topbar-height) 0 0 270px;
+        background: rgba(0, 0, 0, 0.45);
+    }
+
+    .grid-2,
+    .grid-3,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .chat-shell {
+        grid-template-columns: 1fr;
+        height: auto;
+        min-height: 75vh;
+    }
+
+    .chat-list {
+        max-height: 220px;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .hide-md {
+        display: none;
+    }
+
+    .mobile-bottom-nav {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 58px;
+        background: var(--surface);
+        border-top: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        z-index: 150;
+    }
+
+    .mobile-bottom-nav a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.18rem;
+        font-size: 0.7rem;
+        color: var(--text-muted);
+        font-weight: 600;
+    }
+
+    .mobile-bottom-nav a.active {
+        color: var(--primary);
+    }
+}
+
+@media (max-width: 600px) {
+    .topbar-search {
+        display: none;
+    }
+    .hide-sm {
+        display: none;
+    }
+}
