@@ -26,18 +26,6 @@ $myCommunities = $myCommsStmt->fetchAll();
 // Subjects for tagging
 $subjects = $pdo->query('SELECT id, code, name FROM subjects ORDER BY code')->fetchAll();
 
-// Announcements strip (Stories-style)
-$announcements = $pdo->query('
-    SELECT p.id, p.title, u.full_name, c.name AS community_name
-    FROM posts p
-    INNER JOIN users u ON u.id = p.user_id
-    LEFT JOIN community_posts cp ON cp.post_id = p.id
-    LEFT JOIN communities c ON c.id = cp.community_id
-    WHERE p.status = "active" AND p.post_type = "announcement"
-    ORDER BY p.created_at DESC
-    LIMIT 6
-')->fetchAll();
-
 // Initial feed (or single post view via ?post=ID)
 $singlePostId = !empty($_GET['post']) ? (int)$_GET['post'] : null;
 $posts = fetchPosts($pdo, $userId, ['feed' => 'latest', 'post_id' => $singlePostId], 1, 10);
@@ -91,17 +79,6 @@ include __DIR__ . '/includes/header.php';
     <?php include __DIR__ . '/includes/sidebar.php'; ?>
 
     <main class="center-feed">
-        <?php if ($announcements && !$singlePostId): ?>
-            <section class="stories-strip" aria-label="Academic announcements">
-                <?php foreach ($announcements as $idx => $ann): ?>
-                    <a href="<?= e(url('dashboard.php?post=' . (int)$ann['id'])) ?>" class="story-pill <?= $idx % 2 === 1 ? 'purple' : '' ?>">
-                        <small><?= e($ann['community_name'] ?? 'Campus Announcement') ?></small>
-                        <strong><?= e(mb_strimwidth($ann['title'] ?: 'Announcement', 0, 52, '...')) ?></strong>
-                    </a>
-                <?php endforeach; ?>
-            </section>
-        <?php endif; ?>
-
         <?php if ($singlePostId): ?>
             <div class="card flex items-center justify-between">
                 <span>Viewing single post #<?= $singlePostId ?></span>
