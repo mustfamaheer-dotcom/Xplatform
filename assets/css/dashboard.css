@@ -7,9 +7,10 @@
     top: 0;
     z-index: 100;
     height: var(--topbar-height);
-    background: var(--surface);
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
     border-bottom: 1px solid var(--border);
-    backdrop-filter: blur(12px);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
 }
 
 .topbar-inner {
@@ -122,17 +123,17 @@
 
 /* Main App Grid */
 .app-shell {
-    max-width: 1400px;
-    margin: 1.25rem auto 3rem;
-    padding: 0 1.25rem;
+    max-width: 1380px;
+    margin: 1.5rem auto 3.5rem;
+    padding: 0 1.5rem;
     display: grid;
-    grid-template-columns: 250px minmax(0, 1fr) 310px;
+    grid-template-columns: 248px minmax(0, 1fr) 316px;
     gap: 1.5rem;
     align-items: start;
 }
 
 .app-shell-2col {
-    grid-template-columns: 250px minmax(0, 1fr);
+    grid-template-columns: 248px minmax(0, 1fr);
 }
 
 /* Left Sidebar */
@@ -230,10 +231,12 @@
     align-items: center;
     justify-content: space-between;
     gap: 0.75rem;
+    padding: 0.35rem 0;
 }
 
 .widget-item-info {
     min-width: 0;
+    flex: 1;
 }
 
 .widget-item-title {
@@ -317,9 +320,9 @@
 
 .composer-options {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-    gap: 0.6rem;
-    margin-top: 0.75rem;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.65rem;
+    margin-top: 0.85rem;
 }
 
 .composer-footer {
@@ -378,7 +381,7 @@
 
 .post-header {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     justify-content: space-between;
     gap: 0.75rem;
 }
@@ -387,6 +390,7 @@
     display: flex;
     align-items: center;
     gap: 0.75rem;
+    min-width: 0;
 }
 
 .post-author-meta strong {

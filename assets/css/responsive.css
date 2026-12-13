@@ -53,7 +53,8 @@
 
     .grid-2,
     .grid-3,
-    .form-row {
+    .form-row,
+    .composer-options {
         grid-template-columns: 1fr;
     }
 
