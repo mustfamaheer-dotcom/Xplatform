@@ -17,7 +17,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     if ($action === 'save_settings') {
         $pairs = [
-            'site_name'          => trim((string)($_POST['site_name'] ?? 'UniConnect')),
+            'site_name'          => trim((string)($_POST['site_name'] ?? 'X Students')),
             'site_tagline'       => trim((string)($_POST['site_tagline'] ?? '')),
             'allow_registration' => !empty($_POST['allow_registration']) ? '1' : '0',
             'max_upload_mb'      => (string)max(1, min(50, (int)($_POST['max_upload_mb'] ?? 15))),
@@ -67,7 +67,7 @@ include __DIR__ . '/../includes/header.php';
                     <input type="hidden" name="action" value="save_settings">
                     <div class="form-group">
                         <label>Site Name</label>
-                        <input type="text" name="site_name" class="form-control" value="<?= e($settingsRows['site_name'] ?? 'UniConnect') ?>">
+                        <input type="text" name="site_name" class="form-control" value="<?= e($settingsRows['site_name'] ?? 'X Students') ?>">
                     </div>
                     <div class="form-group">
                         <label>Tagline</label>

@@ -866,7 +866,7 @@ INSERT INTO `academic_events` (`title`, `description`, `event_date`, `location`,
 
 -- Platform Settings
 INSERT INTO `platform_settings` (`setting_key`, `setting_value`) VALUES
-('site_name', 'UniConnect'),
+('site_name', 'X Students'),
 ('site_tagline', 'University Student Community Platform'),
 ('allow_registration', '1'),
 ('max_upload_mb', '10'),

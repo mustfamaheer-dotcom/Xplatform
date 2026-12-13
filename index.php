@@ -23,7 +23,7 @@ $stats = [
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UniConnect — University Student Community Platform</title>
+    <title>X Students — University Student Community Platform</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -42,7 +42,7 @@ $stats = [
         <div class="landing-nav-inner">
             <a href="<?= e(url('index.php')) ?>" class="brand-logo">
                 <span class="brand-icon"><i class="fa-solid fa-graduation-cap"></i></span>
-                <span class="brand-text">Uni<span>Connect</span></span>
+                <span class="brand-text">X <span>Students</span></span>
             </a>
             <div class="flex items-center gap-1">
                 <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme">
@@ -64,7 +64,7 @@ $stats = [
                     Your Campus Hub for <span>Knowledge, Communities &amp; Collaboration</span>
                 </h1>
                 <p class="hero-subtitle">
-                    UniConnect brings together academic discussions, faculty communities, shared lecture resources, and real-time student networking in one clean, secure platform.
+                    X Students brings together academic discussions, faculty communities, shared lecture resources, and real-time student networking in one clean, secure platform.
                 </p>
                 <div class="hero-cta">
                     <a href="<?= e(url('register.php')) ?>" class="btn btn-primary btn-lg">

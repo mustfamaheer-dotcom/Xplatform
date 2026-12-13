@@ -6,7 +6,7 @@
 if (!isset($currentUser)) {
     $currentUser = currentUser();
 }
-$pageTitle = $pageTitle ?? 'UniConnect';
+$pageTitle = $pageTitle ?? 'X Students';
 $activeNav = $activeNav ?? 'home';
 $counts    = $currentUser ? getUserHeaderCounts((int)$currentUser['id']) : ['notifications' => 0, 'messages' => 0];
 $flash     = getFlash();
@@ -18,7 +18,7 @@ $flash     = getFlash();
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="<?= e(csrfToken()) ?>">
     <meta name="base-url" content="<?= e(BASE_URL) ?>">
-    <title><?= e($pageTitle) ?> — UniConnect</title>
+    <title><?= e($pageTitle) ?> — X Students</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -49,7 +49,7 @@ $flash     = getFlash();
                 </button>
                 <a href="<?= e(url('dashboard.php')) ?>" class="brand-logo">
                     <span class="brand-icon"><i class="fa-solid fa-graduation-cap"></i></span>
-                    <span class="brand-text">Uni<span>Connect</span></span>
+                    <span class="brand-text">X <span>Students</span></span>
                 </a>
             </div>
 

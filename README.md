@@ -1,6 +1,6 @@
-# UniConnect – Student Community Management System
+# X Students – Student Community Management System
 
-**UniConnect** is a modern, responsive, and secure university social media & academic collaboration platform built exclusively with **HTML5, CSS3, Vanilla JavaScript (ES6+), Native PHP 8+, and MySQL (PDO)**.
+**X Students** is a modern, responsive, and secure university social media & academic collaboration platform built exclusively with **HTML5, CSS3, Vanilla JavaScript (ES6+), Native PHP 8+, and MySQL (PDO)**.
 
 ---
 

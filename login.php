@@ -71,7 +71,7 @@ $flash = getFlash();
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sign In — UniConnect</title>
+    <title>Sign In — X Students</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -87,7 +87,7 @@ $flash = getFlash();
         <div class="auth-header">
             <a href="<?= e(url('index.php')) ?>" class="brand-logo" style="justify-content:center;margin-bottom:0.75rem;">
                 <span class="brand-icon"><i class="fa-solid fa-graduation-cap"></i></span>
-                <span class="brand-text">Uni<span>Connect</span></span>
+                <span class="brand-text">X <span>Students</span></span>
             </a>
             <h2>Welcome Back</h2>
             <p>Sign in with your university account</p>
@@ -127,7 +127,7 @@ $flash = getFlash();
         </form>
 
         <p class="text-muted text-sm mt-2" style="text-align:center;">
-            New to UniConnect? <a href="<?= e(url('register.php')) ?>"><strong>Create an account</strong></a>
+            New to X Students? <a href="<?= e(url('register.php')) ?>"><strong>Create an account</strong></a>
         </p>
 
         <div class="card mt-2" style="background:var(--surface-alt);padding:0.75rem;font-size:0.78rem;">
