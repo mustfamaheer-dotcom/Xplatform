@@ -127,6 +127,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Register — X Students</title>
+    <link rel="icon" type="image/png" href="<?= e(url('assets/images/logo.png')) ?>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -141,7 +142,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <div class="auth-card auth-card-wide">
         <div class="auth-header">
             <a href="<?= e(url('index.php')) ?>" class="brand-logo" style="justify-content:center;margin-bottom:0.75rem;">
-                <span class="brand-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                <img src="<?= e(url('assets/images/logo.png')) ?>" alt="X Students Logo" class="brand-logo-img">
                 <span class="brand-text">X <span>Students</span></span>
             </a>
             <h2>Create Your Student Account</h2>
