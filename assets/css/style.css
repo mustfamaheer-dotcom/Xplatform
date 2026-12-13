@@ -247,7 +247,8 @@ img {
 
 .form-control {
     width: 100%;
-    padding: 0.65rem 0.9rem;
+    min-height: 40px;
+    padding: 0.55rem 0.9rem;
     border: 1px solid var(--border);
     border-radius: var(--radius-sm);
     background: var(--surface);

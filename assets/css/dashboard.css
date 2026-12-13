@@ -14,14 +14,14 @@
 }
 
 .topbar-inner {
-    max-width: 1400px;
+    max-width: 1380px;
     height: 100%;
     margin: 0 auto;
-    padding: 0 1.25rem;
+    padding: 0 1.5rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 1rem;
+    gap: 1.25rem;
 }
 
 .topbar-left {
@@ -259,8 +259,9 @@
 .center-feed {
     display: flex;
     flex-direction: column;
-    gap: 1.15rem;
+    gap: 1.25rem;
     min-width: 0;
+    width: 100%;
 }
 
 .stories-strip {
