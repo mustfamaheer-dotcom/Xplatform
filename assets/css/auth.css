@@ -109,8 +109,8 @@
     align-items: center;
     justify-content: center;
     padding: 2rem 1rem;
-    background: radial-gradient(circle at top right, rgba(79, 70, 229, 0.12), transparent 45%),
-                radial-gradient(circle at bottom left, rgba(124, 58, 237, 0.1), transparent 45%),
+    background: radial-gradient(circle at top right, rgba(29, 78, 216, 0.14), transparent 45%),
+                radial-gradient(circle at bottom left, rgba(212, 175, 55, 0.14), transparent 45%),
                 var(--bg);
 }
 
@@ -146,9 +146,9 @@
     margin-bottom: 1rem;
 }
 
-.alert-danger  { background: var(--danger-soft);  color: var(--danger);  border: 1px solid rgba(225, 29, 72, 0.3); }
+.alert-danger  { background: var(--danger-soft);  color: var(--danger);  border: 1px solid rgba(220, 38, 38, 0.3); }
 .alert-success { background: var(--success-soft); color: var(--success); border: 1px solid rgba(5, 150, 105, 0.3); }
-.alert-info    { background: var(--primary-soft); color: var(--primary); border: 1px solid rgba(79, 70, 229, 0.3); }
+.alert-info    { background: var(--primary-soft); color: var(--primary); border: 1px solid rgba(29, 78, 216, 0.3); }
 
 @media (max-width: 900px) {
     .hero-section {

@@ -280,7 +280,7 @@
 }
 
 .story-pill.purple {
-    background: linear-gradient(135deg, var(--accent-purple), var(--primary));
+    background: linear-gradient(135deg, var(--navy), #B48A1E);
 }
 
 .story-pill small {
