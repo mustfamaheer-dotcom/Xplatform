@@ -95,44 +95,44 @@ include __DIR__ . '/includes/header.php';
                             <span class="avatar-md avatar-initials"><?= e(userInitials($currentUser['full_name'])) ?></span>
                         <?php endif; ?>
                         <div class="composer-fields">
-                            <input type="text" name="title" class="form-control" placeholder="Optional post title (e.g. Question about CS302 B-Trees)">
-                            <textarea name="content" class="form-control" rows="3" placeholder="Share a discussion, academic question, or study update..." required></textarea>
+                            <input type="text" name="title" class="form-control composer-input" placeholder="Optional post title (e.g. Question about CS302 B-Trees)">
+                            <textarea name="content" class="form-control composer-input" rows="3" placeholder="Share a discussion, academic question, or study update..." required></textarea>
+
+                            <div class="composer-options">
+                                <select name="post_type" class="form-control composer-select" aria-label="Post type">
+                                    <option value="text">Type: Discussion</option>
+                                    <option value="question">Type: Question</option>
+                                    <option value="resource">Type: Resource Note</option>
+                                    <option value="announcement">Type: Announcement</option>
+                                </select>
+                                <select name="community_id" class="form-control composer-select" aria-label="Target community">
+                                    <option value="0">Feed: Personal (All)</option>
+                                    <?php foreach ($myCommunities as $comm): ?>
+                                        <option value="<?= (int)$comm['id'] ?>"><?= e($comm['name']) ?></option>
+                                    <?php endforeach; ?>
+                                </select>
+                                <select name="subject_id" class="form-control composer-select" aria-label="Tag subject">
+                                    <option value="0">Subject: Optional</option>
+                                    <?php foreach ($subjects as $sub): ?>
+                                        <option value="<?= (int)$sub['id'] ?>"><?= e($sub['code'] . ' — ' . $sub['name']) ?></option>
+                                    <?php endforeach; ?>
+                                </select>
+                                <select name="visibility" class="form-control composer-select" aria-label="Post visibility">
+                                    <option value="public">Visibility: Public</option>
+                                    <option value="friends">Visibility: Friends Only</option>
+                                </select>
+                            </div>
+
+                            <div class="composer-footer">
+                                <label class="btn btn-outline btn-sm" style="cursor:pointer;">
+                                    <i class="fa-regular fa-images"></i> Attach Images
+                                    <input type="file" name="images[]" multiple accept="image/jpeg,image/png,image/webp,image/gif" hidden>
+                                </label>
+                                <button type="submit" class="btn btn-primary btn-sm" style="padding:0.55rem 1.15rem;">
+                                    <i class="fa-regular fa-paper-plane"></i> Publish Post
+                                </button>
+                            </div>
                         </div>
-                    </div>
-
-                    <div class="composer-options">
-                        <select name="post_type" class="form-control">
-                            <option value="text">Discussion</option>
-                            <option value="question">Question</option>
-                            <option value="resource">Resource Note</option>
-                            <option value="announcement">Announcement</option>
-                        </select>
-                        <select name="community_id" class="form-control">
-                            <option value="0">Personal Feed (All)</option>
-                            <?php foreach ($myCommunities as $comm): ?>
-                                <option value="<?= (int)$comm['id'] ?>"><?= e($comm['name']) ?></option>
-                            <?php endforeach; ?>
-                        </select>
-                        <select name="subject_id" class="form-control">
-                            <option value="0">Tag Subject (Optional)</option>
-                            <?php foreach ($subjects as $sub): ?>
-                                <option value="<?= (int)$sub['id'] ?>"><?= e($sub['code'] . ' — ' . $sub['name']) ?></option>
-                            <?php endforeach; ?>
-                        </select>
-                        <select name="visibility" class="form-control">
-                            <option value="public">Public</option>
-                            <option value="friends">Friends Only</option>
-                        </select>
-                    </div>
-
-                    <div class="composer-footer">
-                        <label class="btn btn-outline btn-sm" style="cursor:pointer;">
-                            <i class="fa-regular fa-images"></i> Attach Images
-                            <input type="file" name="images[]" multiple accept="image/jpeg,image/png,image/webp,image/gif" hidden>
-                        </label>
-                        <button type="submit" class="btn btn-primary">
-                            <i class="fa-regular fa-paper-plane"></i> Publish Post
-                        </button>
                     </div>
                 </form>
             </section>
